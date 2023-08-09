@@ -18,7 +18,7 @@ The problem arose me for me in the question of how does the View and the ViewMod
 
 Personally the View-First approach is hard to swallow as the Views are only meant to contain code for the View. For example, animation that appears in the View. This sounds logical so to then handle the creation of ViewModels in the View seems to run absolute counter to that.
 
-My argument against the ViewModel-first approach is a little weaker. The use of a data template seemed to be a bit of a cop-out considering one had Windows and UserControls that one could use to preview XAML. 
+My argument against the ViewModel-first approach is a little weaker. The use of a data template seemed to be a bit of a cop-out considering one had Windows and UserControls that one could use to preview XAML. An excellent WPF framework called [https://github.com/canton7/Stylet](Stylet) used dependency properties to find, create and bind the view. Again, would all C# XAML platforms have these particular features.
 
 As I learned more about WPF, Prism and Uno then I was exposed to the use of Dependency Injection and IoC containers. These are certainly useful but again they seemed to me to be a bit of a Deus Ex Machina which just allowed instances of classes to be handily placed willy-nilly.
 
