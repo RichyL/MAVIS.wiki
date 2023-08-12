@@ -36,6 +36,10 @@ This is a poor man's IoC container. This is the class which creates objects and 
 
 As this class provides the ViewModels to the Navigation Service it means that the services can be injected into the ViewModel as it is created and then passed to the Navigation Service to be used.
 
+## [Services](#Services)
+
+Services fit into the architecture by being part of the AppFactory. The Services would normally be from other projects and created in the AppFactory so that they can be injected into the ViewModel which is sent to passed to the NavigationService.
+
 # Project Structure
 
 Originally the aim was to make a framework but it was very quickly obvious that with the aim to keep it simple then having MAVIS as a project one could extend would be easiest. The Navigation Framework uses enums to supply routes which is not possible to do with the framework. The App Factory does not have a means of adding services. Instead one would just add the code to create the service themselves thus avoiding the need to have code to handle the services.
