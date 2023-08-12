@@ -42,4 +42,4 @@ Services fit into the architecture by being part of the AppFactory. The Services
 
 # Project Structure
 
-Originally the aim was to make a framework but it was very quickly obvious that with the aim to keep it simple then having MAVIS as a project one could extend would be easiest. The Navigation Framework uses enums to supply routes which is not possible to do with the framework. The App Factory does not have a means of adding services. Instead one would just add the code to create the service themselves thus avoiding the need to have code to handle the services.
+Originally the aim was to make a framework but it was very quickly obvious that with the aim to keep it simple then having MAVIS as a project one could extend would be easiest. The Navigation Framework uses enums to supply routes which is not possible to do with the framework. 
