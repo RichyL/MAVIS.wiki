@@ -6,4 +6,6 @@ This project was created as an experiment in making a Model-View-ViewModel (MVVM
 
 [Architecture](Architecture)
 
+[Navigation](Navigation)
+
 [Future Development](Future_Development)
