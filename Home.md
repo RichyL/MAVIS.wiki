@@ -6,6 +6,6 @@ This project was created as an experiment in making a Model-View-ViewModel (MVVM
 
 [Architecture](Architecture)
 
-[Navigation](Navigation)
+[Use of the MAVIS Pattern](Use-Of-The-MAVIS-Pattern)
 
 [Future Development](Future_Development)
