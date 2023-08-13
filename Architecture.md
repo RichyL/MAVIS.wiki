@@ -15,11 +15,13 @@ The App class is the starting point and is used to create the required elements 
 
 ## [Navigation Service](#Navigation-Service) 
 
+Navigation is similar to other frameworks like Stylet, FreshMVVM and Prism in that it will locate Views and ViewModels, get or create instances and then bind them together. Unlike those frameworks MAVIS does not use reflection to find the appropriate View instance to create and uses enums as described below.
+
 The Navigation Service is responsible for the creation of Views and ViewModels. It implements the `INavigationService` interface and uses the following method to perform navigation:
 
 `void NavigateTo(NavigationRoutes route, object? message = null);`
 
-The `NavigationRoutes` object is an enum used to represent the page of the application to show to the user. Normally MVVM frameworks used a string as a route. However, this links compile time checks and for small applications is sufficient. Obviously for applications where a page showing a list of products can then navigate to a detailed project page then this is in no way sufficient. This is one of the trade-offs made with the MAVIS project. Additionally, it means that the project could not be a framework as it is impossible to set the enum later. With some modifications the Navigation Service could be changed to use routes if required for the application.
+The `NavigationRoutes` object is an enum used to represent the page of the application to show to the user. Normally MVVM frameworks use strings as a route. However, this approach lacks compile time checking and for small applications is sufficient. Obviously for applications where a page showing a list of products can then navigate to a detailed project page then this is in no way sufficient. This is one of the trade-offs made with the MAVIS project. Additionally, it means that the project could not be a framework as it is impossible to set the enum later. With some modifications the Navigation Service could be changed to use routes if required for the application.
 
 The Navigation Service has a reference to the [AppFactory](#AppFactory) and this is used to return the View and ViewModel using the following code:
 
@@ -29,6 +31,8 @@ The Navigation Service has a reference to the [AppFactory](#AppFactory) and this
 ```
 
 The View and ViewModel are then bound and shown in the Window. 
+
+
 
 ## [AppFactory](#AppFactory)
 
