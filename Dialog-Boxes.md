@@ -26,4 +26,4 @@ The `DialogResultAvailable` is a delegate that allows the SimpleDialog to call s
 
 These are dialogs where a modal Window appears but the View is specified by a `ComplexDialogRoute` enum value. The Navigation Service accepts a ViewModel which is to be bound to the View. The intent is the calling ViewModel will pass itself as the ViewModel. This makes the code for the `ComplexDialog` class simpler as it only requires being able to populate the Window with a View and then to have code to close the Window.
 
-Because the calling ViewModel is intended to be used in the dialog then there is no requirement for any callback. The View will be bound to [MAVIS Properties](MAVIS-Properties) and [MAVIS Methods(MAVIS-Methods) of the calling ViewModel.
+Because the calling ViewModel is intended to be used in the dialog then there is no requirement for any callback. The View will be bound to [MAVIS Properties](MAVIS-Properties) and [MAVIS Methods](MAVIS-Methods) of the calling ViewModel.
