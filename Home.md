@@ -8,4 +8,6 @@ This project was created as an experiment in making a Model-View-ViewModel (MVVM
 
 [Use of the MAVIS Pattern](Use-Of-The-MAVIS-Pattern)
 
+[Source Generators](Source-Generators)
+
 [Future Development](Future_Development)
